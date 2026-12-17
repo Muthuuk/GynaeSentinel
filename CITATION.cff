@@ -3,6 +3,7 @@ message: "If you use this software, please cite it using these metadata."
 title: "GynaeSentinel: AI agent for gynaecology and pregnancy: urgent signs, cycles, PCOS, endometriosis and pregnancy risk, private by design"
 version: "1.0.1"
 date-released: 2026-12-17
+doi: "10.5281/zenodo.25361320"
 license: MIT
 repository-code: "https://github.com/Muthuuk/GynaeSentinel"
 url: "https://gynaesentinel.onrender.com"
