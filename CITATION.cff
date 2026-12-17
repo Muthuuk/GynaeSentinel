@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "GynaeSentinel: AI agent for gynaecology and pregnancy: urgent signs, cycles, PCOS, endometriosis and pregnancy risk, private by design"
+version: "1.0.0"
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Muthuuk/GynaeSentinel"
+url: "https://gynaesentinel.onrender.com"
+authors:
+  - family-names: Ramachandran
+    given-names: Muthu
+    affiliation: "Forti5 Technologies Ltd; CAIDS, University of South Africa (UNISA)"
+    orcid: "https://orcid.org/0000-0002-5303-3100"
