@@ -1,7 +1,7 @@
 /* config.js - settings the app owner can change without touching the code. */
 window.APP_CONFIG = {
   appName: "GynaeSentinel",
-  version: "1.0.0",
+  version: "1.0.1",
   brand: "#6C3483",
   // Zenodo DOI: paste it here (for example "10.5281/zenodo.12345678") after the first release, and in CITATION.cff.
   doi: "",

@@ -2,7 +2,7 @@
   "title": "GynaeSentinel: AI agent for gynaecology and pregnancy: urgent signs, cycles, PCOS, endometriosis and pregnancy risk, private by design (ABH 2027 research prototype)",
   "description": "GynaeSentinel is an AI agent for gynaecology and pregnancy, built with strong privacy. It checks urgent symptoms (possible ectopic pregnancy, torsion, heavy bleeding, pre-eclampsia, post-menopausal bleeding), tracks cycles against FIGO limits, applies the 2023 PCOS criteria, points to endometriosis (NICE NG73), assesses pre-eclampsia risk and blood pressure (NICE NG133) and birth planning, and matches results to guideline pathways as discussion points. Explainable models trained on open data estimate PCOS likelihood (541 women), high pregnancy risk (Maternal Health Risk data, duplicates removed) and CTG class (2,126 traces). Nothing leaves the device. Research prototype; not a medical device.",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "creators": [
     {
